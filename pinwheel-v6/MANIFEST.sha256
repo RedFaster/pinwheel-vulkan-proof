@@ -1,0 +1,9 @@
+SHA256SUMS for instruments/parts/public/pinwheel-v6
+Generated: 2026-12-30
+llama.cpp source: commit df263f8d224348370e1c5cd0cab7cd04c863f953 (source at commit df263f8, not distributed; clone separately)
+Binaries copied from build-vulkan/bin (byte-identical):
+  llama-server              e3cc49de91dbe2be479e6c28322dce9b91089d91c506caef137113b20b0d6990
+  libllama-server-impl.so   6876a194b919f43437c4188f664a4237a060390a7f5393630e5a6f62200ad03e
+  libllama.so.1.2.0         5113493224b441e7b5b5c1cc41fc91f6de7071b0bc3e3db6bf14dc912ada24c8
+  libggml-vulkan.so.1.3.0   16383b8a7bbd35823578f07c59a7cff1767b61b5a0376c9ce230b0bdb9f8b365
+README.md: public-engine-doc v2 (2026-12-30); DESIGN.md holds relocated design notes
